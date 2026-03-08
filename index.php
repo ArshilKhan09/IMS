@@ -77,10 +77,6 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
                 Sign In →
             </button>
         </form>
-
-        <p style="text-align:center; margin-top:20px; font-size:13px; color:var(--text-muted);">
-            Demo: admin@inventory.com / password
-        </p>
     </div>
 </div>
 </body>
