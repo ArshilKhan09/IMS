@@ -1,5 +1,11 @@
+
 # 📦 Inventory Management System
-### Final Year Project — HTML, CSS, PHP, MySQL
+
+## Final Year Project — HTML, CSS, PHP, MySQL
+---
+## 🚀 About the Project
+The Inventory Management System is a web-based application designed to help businesses efficiently manage their product inventory. It provides a centralized platform to track stock levels, manage suppliers and categories, record every stock movement, and generate insightful reports — all through a clean and modern interface.
+This project was developed as a Final Year Undergraduate Project and demonstrates the use of core web technologies including PHP, MySQL, HTML, CSS, and JavaScript to build a fully functional, secure, and user-friendly CRUD application.
 
 ---
 
@@ -58,8 +64,8 @@ Or paste the contents of `database.sql` into phpMyAdmin's SQL tab.
 Edit `includes/config.php`:
 ```php
 define('DB_HOST', 'localhost');
-define('DB_USER', 'root');       // Your MySQL username
-define('DB_PASS', '');           // Your MySQL password
+define('DB_USER', 'admin@inventory.com');      
+define('DB_PASS', 'admin.123');           
 define('DB_NAME', 'inventory_db');
 ```
 
@@ -73,22 +79,63 @@ Navigate to: `http://localhost/inventory_system/`
 | Field    | Value                  |
 |----------|------------------------|
 | Email    | admin@inventory.com    |
-| Password | password               |
+| Password | admin.123               |
 | Role     | Admin                  |
 
 ---
 
 ## ✨ Features
 
-| Module              | Features                                              |
-|---------------------|-------------------------------------------------------|
-| **Dashboard**       | Stats cards, low stock alerts, recent transactions    |
-| **Products**        | Add, Edit, Delete, Search, SKU, status management     |
-| **Stock**           | Stock In, Stock Out, Adjustment transactions          |
-| **Categories**      | Full CRUD with product count                          |
-| **Suppliers**       | Full CRUD with contact info                           |
-| **Reports**         | Category-wise report, top products, low stock report  |
-| **Users (Admin)**   | Add users, reset passwords, role management           |
+🔐 Authentication & Access Control
+
+    Secure login with bcrypt password hashing
+    Role-based access control — Admin and Staff roles
+    Session-based authentication on every page
+    Admin-only user management panel
+
+📦 Product Management
+
+    Add, Edit, Delete products
+    Assign products to categories and suppliers
+    Track SKU (Stock Keeping Unit) for each product
+    Set minimum stock alert levels
+    Mark products as Active / Inactive
+    Live search across all products
+
+🔄 Stock Transactions
+
+    Stock In — record incoming inventory
+    Stock Out — record outgoing inventory
+    Adjustment — manually correct stock levels
+    Full transaction history with timestamps
+    Prevents stock-out below zero with validation
+
+🗂️ Category Management
+
+    Full CRUD for product categories
+    View product count per category
+
+🏭 Supplier Management
+
+    Full CRUD for supplier records
+    Store contact info — email, phone, address
+    View number of products per supplier
+
+📊 Reports & Analytics
+
+    Total inventory value (MRP vs Cost)
+    Potential profit calculation
+    Inventory breakdown by category
+    Top 10 products by inventory value
+    Low stock report
+    Stock transaction summary (last 30 days)
+    Printable reports
+
+👥 User Management (Admin Only)
+
+    Add new staff or admin users
+    Reset user passwords
+    Delete users
 
 ---
 
@@ -106,3 +153,12 @@ Navigate to: `http://localhost/inventory_system/`
 - **Backend**: PHP 8.x
 - **Database**: MySQL
 - **Fonts**: Google Fonts (Syne + DM Sans)
+
+---
+
+## 👨‍💻 Author
+Arshil Khan
+
+GitHub: @ArshilKhan09<br>
+LinkedIn: https://www.linkedin.com/in/arshilkhanofficial/<br>
+Email: arshilkhan529@gmail.com
