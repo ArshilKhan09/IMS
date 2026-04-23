@@ -79,7 +79,7 @@ Navigate to: `http://localhost/inventory_system/`
 | Field    | Value                  |
 |----------|------------------------|
 | Email    | admin@inventory.com    |
-| Password | admin.123               |
+| Password | admin.123              |
 | Role     | Admin                  |
 
 ---
